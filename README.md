@@ -19,7 +19,7 @@ This repository contains my SQL practice and learning progress to become a Data 
 A SELECT statement is a digital search request used to look up and display specific information from a database without changing or deleting anything. Think of it like using search filters on a shopping website to show only the exact items you want to see.
 
 
-/*
+
   ## 1. Business Challenge 1 Marketing Campaign
 Department: Marketing
 
@@ -28,17 +28,15 @@ Marketing wants to send a promotional email to every customer. The email should 
 
 ### My analysis:
 Marketing needs the customer's first name to personalize the email and the email address to send the campaign.
-*/
+
 
 ### SQL Solution
 
 SELECT first_name, email
-
 FROM customer;
 
 
 ### Expected Result
-
 The query returns the first name and email address of every customer. This information can be used by the Marketing department to send promotional emails.
 
 ---
@@ -55,18 +53,33 @@ I need the customer data. The “customers” table contains the customers’ ID
 ### SQL Solution
 
 SELECT first_name, last_name, customer_id 
-
 FROM customer; 
 
 ### Expected Result
-
 The query returns each customer's first name, last name, and customer ID. This information helps the customer service agent verify the customer's identity before discussing the account.
 
 
 ## Reflection
-
 Today I learned that before writing SQL I should understand what the business really needs. Only then should I choose the table and the columns.
 
+
+### Lesson -02- Select Distinct 
+Use DISTINCT only when duplicate values are not useful for the business question. DISTINCT compares the selected columns, not just one column.
+
+## 1. The CEO's Question 
+
+### Problem: The CEO asks: How many different movie ratings do we currently have in our catalog?
+
+### My analysis:
+They want to know the different movie ratings available in the catalog. 
+
+### SQL Solution
+
+select distinct(rating) 
+from film; 
+
+## Reflection
+The CEO wants to know the different movie ratings available in the catalog. He is not interested in how many movies there are. He only wants to know the available ratings.
 
 ## Topics
 - SELECT STATEMENTS
