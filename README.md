@@ -63,7 +63,7 @@ The query returns each customer's first name, last name, and customer ID. This i
 Today I learned that before writing SQL I should understand what the business really needs. Only then should I choose the table and the columns.
 
 
-### Lesson -02- Select Distinct 
+###  Lesson-02-SELECT DISTINCT 
 Use DISTINCT only when duplicate values are not useful for the business question. DISTINCT compares the selected columns, not just one column.
 
 ## 1. The CEO's Question 
