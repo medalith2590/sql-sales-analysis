@@ -76,11 +76,51 @@ They want to know the different movie ratings available in the catalog.
 
 ### SQL Solution
 
-select distinct(rating) 
+SELECT DISTINCT(rating) 
+FROM film; 
+
+## Expected Result
+The CEO wants to know the different movie ratings available in the catalog. He is not interested in how many movies there are. He only wants to know the available ratings.
+
+### Lesson-03-COUNT
+COUNT() is used to count rows or values in a database. It is useful when the business question asks "How many?"
+
+## 1. The manager asks: How many customers are in the database?
+
+### My analysis:
+In this case, the manager is asking for the total number of customers in the database, so it means we need a number. 
+
+### SQL Solution
+
+SELECT COUNT(*)
+FROM customer;
+
+## Expected Result
+The query returns the total number of customers registered in the database.
+
+## 2. The CEO asks: How many different movie ratings exist? 
+
+### My analysis:
+The business is asking for a number, but only for unique ratings. Therefore, I need to combine COUNT() with DISTINCT.
+
+### SQL Solution
+
+SELECT count (distinct (rating)) 
 from film; 
 
+## Expected Result
+The query returns the number of different movie ratings available in the catalog.
+
+## Key Takeaways
+
+- COUNT() is useful when the business asks "How many?"
+- DISTINCT is useful when we need unique values.
+- COUNT(DISTINCT column) tells us how many unique values exist.
+- Before writing SQL, I should understand exactly what the business is asking.
+
 ## Reflection
-The CEO wants to know the different movie ratings available in the catalog. He is not interested in how many movies there are. He only wants to know the available ratings.
+Before learning COUNT(), I mainly focused on selecting and displaying information. With COUNT(), I learned how SQL can answer questions that require a number rather than a list of records.
+
 
 ## Topics
 - SELECT STATEMENTS
